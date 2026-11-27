@@ -65,4 +65,4 @@ This project implements a 4-state EKF ($\mathbf{x} = [\phi, \theta, b_p, b_q]^T$
 └── EKF_media/          # Simulation plots and error metrics table
 ```
 
-Read the full mathematical derivations, implementation details, and analysis in the **[Final Project Report (PDF)](report/UAV_Roll_Pitch_EKF_Report.pdf)**.
+Read the full mathematical derivations, implementation details, and analysis in the **[Final Project Report (PDF)](MiniProject.pdf)**.

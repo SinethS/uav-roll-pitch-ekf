@@ -35,8 +35,8 @@ This project implements a 4-state EKF ($\mathbf{x} = [\phi, \theta, b_p, b_q]^T$
 * **Online Bias Convergence:** Starting from $0^\circ/\text{s}$, the EKF converges within $3\text{--}5\,\text{s}$ to **$+0.591^\circ/\text{s}$** (true: $+0.500^\circ/\text{s}$) and **$-0.341^\circ/\text{s}$** (true: $-0.300^\circ/\text{s}$).
 
 <p align="center">
-  <img src="report/EKF_media/figure_6.png" width="48%" alt="Roll Comparison"/>
-  <img src="report/EKF_media/figure_9.png" width="48%" alt="Pitch Error"/>
+  <img src="EKF_media/figure_6.png" width="48%" alt="Roll Comparison"/>
+  <img src="EKF_media/figure_9.png" width="48%" alt="Pitch Error"/>
 </p>
 
 ---
@@ -60,11 +60,9 @@ This project implements a 4-state EKF ($\mathbf{x} = [\phi, \theta, b_p, b_q]^T$
 ## Repository Structure
 
 ```text
-├── src/UAV_Attitude_EKF.m               # Complete Octave/MATLAB simulation & EKF script
-└── report/
-    ├── main.tex                         # LaTeX source of the project report
-    ├── EKF_media/                       # Simulation plots and error metrics table
-    └── UAV_Roll_Pitch_EKF_Report.pdf    # Final compiled report
+├── ekf.m               # Complete Octave/MATLAB simulation & EKF script
+└── report              # Final compiled report
+└── EKF_media/          # Simulation plots and error metrics table
 ```
 
 Read the full mathematical derivations, implementation details, and analysis in the **[Final Project Report (PDF)](report/UAV_Roll_Pitch_EKF_Report.pdf)**.

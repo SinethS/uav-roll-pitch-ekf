@@ -2,8 +2,6 @@
 
 An Extended Kalman Filter (EKF) implementation in **GNU Octave / MATLAB** for unmanned aerial vehicle (UAV) roll ($\phi$) and pitch ($\theta$) attitude estimation via 6-axis IMU (tri-axial gyroscope + tri-axial accelerometer) sensor fusion.
 
-Developed as a mini-project for **EN4594 – Autonomous Systems** (University of Moratuwa).
-
 ---
 
 ## Overview
@@ -48,7 +46,7 @@ This project implements a 4-state EKF ($\mathbf{x} = [\phi, \theta, b_p, b_q]^T$
 ### Using GNU Octave or MATLAB
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/uav-roll-pitch-ekf.git
+   git clone https://github.com/SinethS/uav-roll-pitch-ekf.git
    cd uav-roll-pitch-ekf/src
    ```
 2. Open **GNU Octave** (or **MATLAB**) and run:
